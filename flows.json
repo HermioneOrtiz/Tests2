@@ -40,6 +40,14 @@
         "env": []
     },
     {
+        "id": "13036ef061f60e19",
+        "type": "tab",
+        "label": "Flow 4",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
         "id": "d392ebdc8ce458c1",
         "type": "ui-base",
         "name": "My Dashboard",
