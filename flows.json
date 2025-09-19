@@ -1,0 +1,1592 @@
+[
+    {
+        "id": "072081fdaa769928",
+        "type": "tab",
+        "label": "Ejercicio 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "7175f9b19bece37e",
+        "type": "tab",
+        "label": "Sensor Temperatura",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "ae2d1cda6ca703b7",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "c9c445e38f5b5c97",
+        "type": "tab",
+        "label": "Flow 2",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "94eac09b6a05fcbe",
+        "type": "tab",
+        "label": "Flow 3",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "d392ebdc8ce458c1",
+        "type": "ui-base",
+        "name": "My Dashboard",
+        "path": "/dashboard",
+        "appIcon": "",
+        "includeClientData": true,
+        "acceptsClientConfig": [
+            "ui-notification",
+            "ui-control"
+        ],
+        "showPathInSidebar": false,
+        "headerContent": "page",
+        "navigationStyle": "default",
+        "titleBarStyle": "default",
+        "showReconnectNotification": true,
+        "notificationDisplayTime": 1,
+        "showDisconnectNotification": true,
+        "allowInstall": true
+    },
+    {
+        "id": "e8bc4d419e70af12",
+        "type": "ui-theme",
+        "name": "Default Theme",
+        "colors": {
+            "surface": "#ffffff",
+            "primary": "#0094CE",
+            "bgPage": "#eeeeee",
+            "groupBg": "#ffffff",
+            "groupOutline": "#cccccc"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "121708a91b97daf2",
+        "type": "ui-page",
+        "name": "Page 1",
+        "ui": "d392ebdc8ce458c1",
+        "path": "/page1",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "e8bc4d419e70af12",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": 0,
+                "cols": 3
+            },
+            {
+                "name": "Tablet",
+                "px": 576,
+                "cols": 6
+            },
+            {
+                "name": "Small Desktop",
+                "px": 768,
+                "cols": 9
+            },
+            {
+                "name": "Desktop",
+                "px": 1024,
+                "cols": 12
+            }
+        ],
+        "order": 2,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "b682883db2b851e6",
+        "type": "ui-group",
+        "name": "Group 1",
+        "page": "121708a91b97daf2",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": true,
+        "disabled": false,
+        "groupType": "default"
+    },
+    {
+        "id": "1f2524898c0ec1af",
+        "type": "ui-page",
+        "name": "Ejercicio1",
+        "ui": "d392ebdc8ce458c1",
+        "path": "/page2",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "e8bc4d419e70af12",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 1,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "743f51afe55cd1ee",
+        "type": "ui-group",
+        "name": "Grupo1",
+        "page": "1f2524898c0ec1af",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "740bfd2bc01cc812",
+        "type": "debug",
+        "z": "072081fdaa769928",
+        "name": "HolaMundo",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 610,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "d5ab978227e90f7b",
+        "type": "inject",
+        "z": "072081fdaa769928",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "helado",
+        "payload": "chocolate",
+        "payloadType": "str",
+        "x": 300,
+        "y": 200,
+        "wires": [
+            [
+                "740bfd2bc01cc812"
+            ]
+        ]
+    },
+    {
+        "id": "efb77e430830d399",
+        "type": "inject",
+        "z": "072081fdaa769928",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "10",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "Sensores",
+        "payload": "{\"Temperatura\":26,\"Humedad\":13,\"Ubicacion del sensor\":\"UTMACH\"}",
+        "payloadType": "json",
+        "x": 310,
+        "y": 280,
+        "wires": [
+            [
+                "740bfd2bc01cc812"
+            ]
+        ]
+    },
+    {
+        "id": "3a81b76c509c2fcc",
+        "type": "switch",
+        "z": "072081fdaa769928",
+        "name": "",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 530,
+        "y": 380,
+        "wires": [
+            [
+                "93f7538c7858fb0a",
+                "17a95be426570724",
+                "c209db555cbceae6"
+            ]
+        ]
+    },
+    {
+        "id": "1619d59bf17c6345",
+        "type": "inject",
+        "z": "072081fdaa769928",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "linea 1",
+        "payload": "43",
+        "payloadType": "num",
+        "x": 320,
+        "y": 360,
+        "wires": [
+            [
+                "3a81b76c509c2fcc"
+            ]
+        ]
+    },
+    {
+        "id": "566cf40a3b162213",
+        "type": "inject",
+        "z": "072081fdaa769928",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "LINEA 2",
+        "payload": "50",
+        "payloadType": "num",
+        "x": 320,
+        "y": 420,
+        "wires": [
+            [
+                "3a81b76c509c2fcc"
+            ]
+        ]
+    },
+    {
+        "id": "2288c0b20ebc5e3a",
+        "type": "inject",
+        "z": "072081fdaa769928",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "linea 3",
+        "payload": "true",
+        "payloadType": "bool",
+        "x": 330,
+        "y": 480,
+        "wires": [
+            [
+                "3a81b76c509c2fcc"
+            ]
+        ]
+    },
+    {
+        "id": "93f7538c7858fb0a",
+        "type": "debug",
+        "z": "072081fdaa769928",
+        "name": "mayor",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 750,
+        "y": 340,
+        "wires": []
+    },
+    {
+        "id": "17a95be426570724",
+        "type": "debug",
+        "z": "072081fdaa769928",
+        "name": "igual43",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 760,
+        "y": 400,
+        "wires": []
+    },
+    {
+        "id": "c209db555cbceae6",
+        "type": "debug",
+        "z": "072081fdaa769928",
+        "name": "istrue",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 750,
+        "y": 460,
+        "wires": []
+    },
+    {
+        "id": "1bb1a0bf15d77a40",
+        "type": "inject",
+        "z": "7175f9b19bece37e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "generar numero",
+        "payload": "",
+        "payloadType": "date",
+        "x": 170,
+        "y": 300,
+        "wires": [
+            [
+                "96b9c3b3ee9e8904"
+            ]
+        ]
+    },
+    {
+        "id": "89797b5842468e30",
+        "type": "debug",
+        "z": "7175f9b19bece37e",
+        "name": "Temperatura",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 810,
+        "y": 180,
+        "wires": []
+    },
+    {
+        "id": "195e9e6cf12a50bd",
+        "type": "debug",
+        "z": "7175f9b19bece37e",
+        "name": "Humedad",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 800,
+        "y": 400,
+        "wires": []
+    },
+    {
+        "id": "492bc734eea4e9d0",
+        "type": "switch",
+        "z": "7175f9b19bece37e",
+        "name": "",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "gt",
+                "v": "50",
+                "vt": "num"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 790,
+        "y": 260,
+        "wires": [
+            [
+                "b853ced42b46969d"
+            ]
+        ]
+    },
+    {
+        "id": "e16ac042d0a1ae08",
+        "type": "function",
+        "z": "7175f9b19bece37e",
+        "name": "Temperatura",
+        "func": "let temp = msg.payload * 10;\nmsg.payload= temp;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 610,
+        "y": 260,
+        "wires": [
+            [
+                "89797b5842468e30",
+                "492bc734eea4e9d0"
+            ]
+        ]
+    },
+    {
+        "id": "660bdc19d54eaaee",
+        "type": "function",
+        "z": "7175f9b19bece37e",
+        "name": "Humedad",
+        "func": "let humedad = (msg.payload * 3) + 2.5;\nmsg.payload = humedad;\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 600,
+        "y": 320,
+        "wires": [
+            [
+                "195e9e6cf12a50bd",
+                "37e54fcf115e1c65"
+            ]
+        ]
+    },
+    {
+        "id": "96b9c3b3ee9e8904",
+        "type": "random",
+        "z": "7175f9b19bece37e",
+        "name": "",
+        "low": 1,
+        "high": 10,
+        "inte": "false",
+        "property": "payload",
+        "x": 400,
+        "y": 300,
+        "wires": [
+            [
+                "e16ac042d0a1ae08",
+                "660bdc19d54eaaee"
+            ]
+        ]
+    },
+    {
+        "id": "37e54fcf115e1c65",
+        "type": "switch",
+        "z": "7175f9b19bece37e",
+        "name": "",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "gt",
+                "v": "90",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 790,
+        "y": 320,
+        "wires": [
+            [
+                "0141fd831f57b71e"
+            ]
+        ]
+    },
+    {
+        "id": "b853ced42b46969d",
+        "type": "function",
+        "z": "7175f9b19bece37e",
+        "name": "Alarma Temp",
+        "func": "msg.payload=  \"⚠️ Alarma: Temperatura mayor a 50\";\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 970,
+        "y": 260,
+        "wires": [
+            [
+                "ba14a10c37fe3f9b"
+            ]
+        ]
+    },
+    {
+        "id": "0141fd831f57b71e",
+        "type": "function",
+        "z": "7175f9b19bece37e",
+        "name": "Alarma Hume",
+        "func": "msg.payload=  \"⚠️ Alarma: Humedad mayor a 90\";\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 980,
+        "y": 320,
+        "wires": [
+            [
+                "195e8284425415f4"
+            ]
+        ]
+    },
+    {
+        "id": "ba14a10c37fe3f9b",
+        "type": "debug",
+        "z": "7175f9b19bece37e",
+        "name": "debug 1",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1200,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "195e8284425415f4",
+        "type": "debug",
+        "z": "7175f9b19bece37e",
+        "name": "debug 2",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1200,
+        "y": 320,
+        "wires": []
+    },
+    {
+        "id": "4a42f4127c5aa3e8",
+        "type": "inject",
+        "z": "ae2d1cda6ca703b7",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "valor aleatorio",
+        "payload": "",
+        "payloadType": "date",
+        "x": 250,
+        "y": 260,
+        "wires": [
+            [
+                "a196adc47b6f1244",
+                "cb0148f808ead879"
+            ]
+        ]
+    },
+    {
+        "id": "a196adc47b6f1244",
+        "type": "random",
+        "z": "ae2d1cda6ca703b7",
+        "name": "random Temp",
+        "low": 1,
+        "high": "50",
+        "inte": "false",
+        "property": "payload",
+        "x": 520,
+        "y": 200,
+        "wires": [
+            [
+                "76f75278220ef93a",
+                "3d791164e0486774"
+            ]
+        ]
+    },
+    {
+        "id": "cb0148f808ead879",
+        "type": "random",
+        "z": "ae2d1cda6ca703b7",
+        "name": "random Humedad",
+        "low": 1,
+        "high": "50",
+        "inte": "true",
+        "property": "payload",
+        "x": 530,
+        "y": 300,
+        "wires": [
+            [
+                "53e7c0f68f0e08a0",
+                "e899151e6d25c3d0"
+            ]
+        ]
+    },
+    {
+        "id": "76f75278220ef93a",
+        "type": "debug",
+        "z": "ae2d1cda6ca703b7",
+        "name": "temperatura",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 750,
+        "y": 120,
+        "wires": []
+    },
+    {
+        "id": "53e7c0f68f0e08a0",
+        "type": "debug",
+        "z": "ae2d1cda6ca703b7",
+        "name": "humedad",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 740,
+        "y": 360,
+        "wires": []
+    },
+    {
+        "id": "3d791164e0486774",
+        "type": "change",
+        "z": "ae2d1cda6ca703b7",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": " $round(msg.payload *10, 2)\t",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 760,
+        "y": 200,
+        "wires": [
+            [
+                "43f592e978b8ef29",
+                "391684d0b2108819"
+            ]
+        ]
+    },
+    {
+        "id": "e899151e6d25c3d0",
+        "type": "change",
+        "z": "ae2d1cda6ca703b7",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "$round(msg.payload * 3 + 2.5, 2)\t",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 760,
+        "y": 280,
+        "wires": [
+            [
+                "87f782533cc7e851",
+                "a08284a08b9c2dec"
+            ]
+        ]
+    },
+    {
+        "id": "43f592e978b8ef29",
+        "type": "debug",
+        "z": "ae2d1cda6ca703b7",
+        "name": "debug 3",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 980,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "87f782533cc7e851",
+        "type": "debug",
+        "z": "ae2d1cda6ca703b7",
+        "name": "debug 4",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 980,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "391684d0b2108819",
+        "type": "switch",
+        "z": "ae2d1cda6ca703b7",
+        "name": "temp",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "gt",
+                "v": "50",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 970,
+        "y": 120,
+        "wires": [
+            [
+                "86670c9f9a50b202"
+            ]
+        ]
+    },
+    {
+        "id": "a08284a08b9c2dec",
+        "type": "switch",
+        "z": "ae2d1cda6ca703b7",
+        "name": "hum",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "gt",
+                "v": "90",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 970,
+        "y": 340,
+        "wires": [
+            [
+                "d0732f15d4ca6945"
+            ]
+        ]
+    },
+    {
+        "id": "86670c9f9a50b202",
+        "type": "change",
+        "z": "ae2d1cda6ca703b7",
+        "name": "Alarma temp",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "Alarma: Temperatura Mayor a 50",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1130,
+        "y": 120,
+        "wires": [
+            [
+                "828232fc8c989a07"
+            ]
+        ]
+    },
+    {
+        "id": "d0732f15d4ca6945",
+        "type": "change",
+        "z": "ae2d1cda6ca703b7",
+        "name": "Alarma hume",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "Alarma: Humedad mayor a 90",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1130,
+        "y": 340,
+        "wires": [
+            [
+                "e43b8e29986d87a5"
+            ]
+        ]
+    },
+    {
+        "id": "828232fc8c989a07",
+        "type": "debug",
+        "z": "ae2d1cda6ca703b7",
+        "name": "debug 5",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1300,
+        "y": 120,
+        "wires": []
+    },
+    {
+        "id": "e43b8e29986d87a5",
+        "type": "debug",
+        "z": "ae2d1cda6ca703b7",
+        "name": "debug 6",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1300,
+        "y": 340,
+        "wires": []
+    },
+    {
+        "id": "98e610bd68073dba",
+        "type": "random",
+        "z": "c9c445e38f5b5c97",
+        "name": "",
+        "low": 1,
+        "high": "100",
+        "inte": "true",
+        "property": "payload",
+        "x": 460,
+        "y": 280,
+        "wires": [
+            [
+                "3885a868b9df96b8",
+                "99844dd2af7a0717",
+                "0de99a856da63dfd",
+                "4abdc4be47614a94",
+                "58ed49f565e0cfd7"
+            ]
+        ]
+    },
+    {
+        "id": "71e37f770d639df1",
+        "type": "inject",
+        "z": "c9c445e38f5b5c97",
+        "name": "Hola",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "7",
+        "crontab": "",
+        "once": false,
+        "onceDelay": "5",
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 290,
+        "y": 280,
+        "wires": [
+            [
+                "98e610bd68073dba"
+            ]
+        ]
+    },
+    {
+        "id": "3885a868b9df96b8",
+        "type": "ui-gauge",
+        "z": "c9c445e38f5b5c97",
+        "name": "Temperatura",
+        "group": "743f51afe55cd1ee",
+        "order": 8,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "gauge",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "°C",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "ok",
+                "textType": "str"
+            },
+            {
+                "from": "30",
+                "color": "#ffc800",
+                "text": "advertencia",
+                "textType": "str"
+            },
+            {
+                "from": "40",
+                "color": "#ea5353",
+                "text": "colapso",
+                "textType": "str"
+            }
+        ],
+        "min": 0,
+        "max": "100",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 710,
+        "y": 300,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "99844dd2af7a0717",
+        "type": "ui-text-input",
+        "z": "c9c445e38f5b5c97",
+        "group": "743f51afe55cd1ee",
+        "name": "",
+        "label": "Number",
+        "order": 7,
+        "width": 0,
+        "height": 0,
+        "topic": "topic",
+        "topicType": "msg",
+        "mode": "text",
+        "tooltip": "",
+        "delay": 300,
+        "passthru": true,
+        "sendOnDelay": false,
+        "sendOnBlur": true,
+        "sendOnEnter": true,
+        "className": "",
+        "clearable": false,
+        "sendOnClear": false,
+        "icon": "",
+        "iconPosition": "left",
+        "iconInnerPosition": "inside",
+        "x": 700,
+        "y": 180,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "0de99a856da63dfd",
+        "type": "ui-notification",
+        "z": "c9c445e38f5b5c97",
+        "ui": "d392ebdc8ce458c1",
+        "position": "top right",
+        "colorDefault": true,
+        "color": "#000000",
+        "displayTime": "3",
+        "showCountdown": true,
+        "outputs": 1,
+        "allowDismiss": true,
+        "dismissText": "Close",
+        "allowConfirm": false,
+        "confirmText": "Confirm",
+        "raw": false,
+        "className": "",
+        "name": "",
+        "x": 730,
+        "y": 220,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "4abdc4be47614a94",
+        "type": "ui-chart",
+        "z": "c9c445e38f5b5c97",
+        "group": "743f51afe55cd1ee",
+        "name": "",
+        "label": "chart",
+        "order": 9,
+        "chartType": "line",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "",
+        "xAxisProperty": "",
+        "xAxisPropertyType": "timestamp",
+        "xAxisType": "time",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "",
+        "yAxisProperty": "payload",
+        "yAxisPropertyType": "msg",
+        "ymin": "",
+        "ymax": "",
+        "bins": 10,
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": 1,
+        "removeOlderUnit": "3600",
+        "removeOlderPoints": "",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": 6,
+        "height": 8,
+        "className": "",
+        "interpolation": "linear",
+        "x": 690,
+        "y": 260,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "b4c4961c17d4a160",
+        "type": "ui-button",
+        "z": "c9c445e38f5b5c97",
+        "group": "743f51afe55cd1ee",
+        "name": "",
+        "label": "button",
+        "order": 6,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 230,
+        "y": 620,
+        "wires": [
+            [
+                "cf6e5ff5e6387719"
+            ]
+        ]
+    },
+    {
+        "id": "4b41e5e50a574c6c",
+        "type": "ui-switch",
+        "z": "c9c445e38f5b5c97",
+        "name": "",
+        "label": "switch",
+        "group": "743f51afe55cd1ee",
+        "order": 5,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "decouple": false,
+        "topic": "topic",
+        "topicType": "msg",
+        "style": "",
+        "className": "",
+        "layout": "row-spread",
+        "clickableArea": "switch",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "",
+        "x": 230,
+        "y": 680,
+        "wires": [
+            [
+                "cf6e5ff5e6387719"
+            ]
+        ]
+    },
+    {
+        "id": "c777d499a3da2c53",
+        "type": "ui-slider",
+        "z": "c9c445e38f5b5c97",
+        "group": "743f51afe55cd1ee",
+        "name": "",
+        "label": "slider",
+        "tooltip": "",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "outs": "all",
+        "topic": "topic",
+        "topicType": "msg",
+        "thumbLabel": "true",
+        "showTicks": "always",
+        "min": 0,
+        "max": 10,
+        "step": 1,
+        "className": "",
+        "iconPrepend": "",
+        "iconAppend": "",
+        "color": "",
+        "colorTrack": "",
+        "colorThumb": "",
+        "showTextField": false,
+        "x": 230,
+        "y": 740,
+        "wires": [
+            [
+                "4abdc4be47614a94"
+            ]
+        ]
+    },
+    {
+        "id": "1743a865c1e69a9e",
+        "type": "ui-number-input",
+        "z": "c9c445e38f5b5c97",
+        "group": "743f51afe55cd1ee",
+        "name": "",
+        "label": "number",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "topic": "topic",
+        "topicType": "msg",
+        "min": 0,
+        "max": 10,
+        "step": 1,
+        "tooltip": "",
+        "passthru": true,
+        "sendOnBlur": true,
+        "sendOnEnter": true,
+        "className": "",
+        "clearable": false,
+        "icon": "",
+        "iconPosition": "left",
+        "iconInnerPosition": "inside",
+        "spinner": "default",
+        "x": 220,
+        "y": 800,
+        "wires": [
+            [
+                "56e36dfda93d6844"
+            ]
+        ]
+    },
+    {
+        "id": "1c8f1fd926de4d26",
+        "type": "ui-text-input",
+        "z": "c9c445e38f5b5c97",
+        "group": "743f51afe55cd1ee",
+        "name": "",
+        "label": "text",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "topic": "topic",
+        "topicType": "msg",
+        "mode": "text",
+        "tooltip": "",
+        "delay": 300,
+        "passthru": true,
+        "sendOnDelay": false,
+        "sendOnBlur": true,
+        "sendOnEnter": true,
+        "className": "",
+        "clearable": false,
+        "sendOnClear": false,
+        "icon": "",
+        "iconPosition": "left",
+        "iconInnerPosition": "inside",
+        "x": 230,
+        "y": 860,
+        "wires": [
+            [
+                "56e36dfda93d6844"
+            ]
+        ]
+    },
+    {
+        "id": "cf6e5ff5e6387719",
+        "type": "ui-chart",
+        "z": "c9c445e38f5b5c97",
+        "group": "743f51afe55cd1ee",
+        "name": "",
+        "label": "chart",
+        "order": 10,
+        "chartType": "line",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "",
+        "xAxisProperty": "",
+        "xAxisPropertyType": "timestamp",
+        "xAxisType": "time",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "",
+        "yAxisProperty": "payload",
+        "yAxisPropertyType": "msg",
+        "ymin": "",
+        "ymax": "",
+        "bins": 10,
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": 1,
+        "removeOlderUnit": "3600",
+        "removeOlderPoints": "",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": 6,
+        "height": 8,
+        "className": "",
+        "interpolation": "linear",
+        "x": 530,
+        "y": 640,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "56e36dfda93d6844",
+        "type": "ui-notification",
+        "z": "c9c445e38f5b5c97",
+        "ui": "d392ebdc8ce458c1",
+        "position": "top right",
+        "colorDefault": true,
+        "color": "#000000",
+        "displayTime": "3",
+        "showCountdown": true,
+        "outputs": 1,
+        "allowDismiss": true,
+        "dismissText": "Close",
+        "allowConfirm": false,
+        "confirmText": "Confirm",
+        "raw": false,
+        "className": "",
+        "name": "",
+        "x": 470,
+        "y": 820,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "58ed49f565e0cfd7",
+        "type": "switch",
+        "z": "c9c445e38f5b5c97",
+        "name": "",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "gt",
+                "v": "50",
+                "vt": "num"
+            },
+            {
+                "t": "lt",
+                "v": "15",
+                "vt": "num"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 630,
+        "y": 400,
+        "wires": [
+            [
+                "35b5cc4d5ac18186"
+            ],
+            [
+                "d354c172b9142bf3"
+            ]
+        ]
+    },
+    {
+        "id": "35b5cc4d5ac18186",
+        "type": "change",
+        "z": "c9c445e38f5b5c97",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "true",
+                "tot": "bool"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 840,
+        "y": 380,
+        "wires": [
+            [
+                "db98ae963b46e13e"
+            ]
+        ]
+    },
+    {
+        "id": "d354c172b9142bf3",
+        "type": "change",
+        "z": "c9c445e38f5b5c97",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "false",
+                "tot": "bool"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 840,
+        "y": 440,
+        "wires": [
+            [
+                "db98ae963b46e13e"
+            ]
+        ]
+    },
+    {
+        "id": "db98ae963b46e13e",
+        "type": "ui-led",
+        "z": "c9c445e38f5b5c97",
+        "name": "",
+        "group": "743f51afe55cd1ee",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "label": "",
+        "labelPlacement": "left",
+        "labelAlignment": "left",
+        "states": [
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#ff0000"
+            },
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#00ff00"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 1030,
+        "y": 400,
+        "wires": []
+    }
+]
